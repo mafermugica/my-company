@@ -6,4 +6,4 @@ Based on the {{args}} create a git branch. Use semantic commits verbs like feat,
 Example:
 Input: I want to add user authentication to my app
 Output: feat/add-user-authentication
-"
+"""
