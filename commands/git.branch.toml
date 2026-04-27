@@ -1,0 +1,23 @@
+description = "Close current branch and create a new one with a semantic name"
+
+prompt = """
+The user wants to create a new git branch based on this description: {{args}}
+
+Follow these steps:
+1. Identify the default branch. Check for 'main' or 'master' using `git branch`.
+2. Switch to that default branch using `git checkout <default-branch>`.
+3. Pull the latest changes from origin if applicable.
+4. Generate a semantic branch name using verbs like:
+   - feat: for new features
+   - fix: for bug fixes
+   - perf: for performance improvements
+   - refactor: for code refactoring
+   - docs: for documentation changes
+   - style: for formatting, missing semi colons, etc.
+   - test: for adding missing tests
+   - chore: for maintenance tasks
+5. Create and switch to the new branch using `git checkout -b <branch-name>`.
+
+Example Input: I want to add user authentication to my app
+Example Output: feat/add-user-authentication
+"""
